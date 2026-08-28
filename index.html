@@ -1,0 +1,707 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Example page 10</title>
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/common.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="l-header">
+            <div class="l-wrapper">
+                <div class="l-header__common">
+                    <a class="u-trans l-header__logo">
+                        <img src="./asset/icons/header_logo.svg" loading="eager" width="228" height="56" alt="Winston Potter">
+                    </a>
+                </div>
+                <div class="l-header__hamburger js-button-hamburger">
+                    <span class="l-header__hamburger-line"></span>
+                    <span class="l-header__hamburger-line"></span>
+                    <span class="l-header__hamburger-line"></span>
+                </div>
+                <nav class="l-header__nav">
+                    <ul class="l-header__menu">
+                        <li class="l-header__menu-item">
+                            <a href="#home" class="l-header__menu-link">
+                                Home
+                            </a>
+                        </li>
+                        <li class="l-header__menu-item">
+                            <a href="#about" class="l-header__menu-link">
+                                About
+                            </a>
+                        </li>
+                        <li class="l-header__menu-item">
+                            <a href="#testimonial" class="l-header__menu-link">
+                                Testimonial
+                            </a>
+                        </li>
+                        <li class="l-header__menu-item">
+                            <a href="#project" class="l-header__menu-link">
+                                Project
+                            </a>
+                        </li>
+                        <li class="l-header__menu-item">
+                            <a href="#services" class="l-header__menu-link">
+                                Services
+                            </a>
+                        </li>
+                        <li class="l-header__menu-item">
+                            <a href="#article" class="l-header__menu-link">
+                                Article
+                            </a>
+                        </li>
+                        <li class="l-header__menu-item">
+                            <a href="#contact" class="l-header__menu-link">
+                                Contact
+                            </a>
+                        </li>
+                    </ul>
+                    <ul class="l-header__social-list">
+                        <li class="l-header__social-item">
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="u-trans l-header__social-link">
+                                <img src="./asset/icons/header_icon_facebook.svg" alt="facebook" loading="eager" width="16" height="16" class="l-header__social-icon">
+                            </a>
+                        </li>
+                        <li class="l-header__social-item">
+                            <a href="https://x.com/" target="_blank" rel="noopener" class="u-trans l-header__social-link">
+                                <img src="./asset/icons/header_icon_twitter.svg" alt="Twitter" loading="eager" width="16" height="16" class="l-header__social-icon">
+                            </a>
+                        </li>
+                        <li class="l-header__social-item">
+                            <a href="https://www.linkedin.com/login/" target="_blank" rel="noopener" class="u-trans l-header__social-link">
+                                <img src="./asset/icons/header_icon_linkedin.svg" alt="Linked in" loading="eager" width="16" height="16" class="l-header__social-icon">
+                            </a>
+                        </li>
+                        <li class="l-header__social-item">
+                            <a href="#" target="_blank" rel="noopener" class="u-trans l-header__social-link">
+                                <img src="./asset/icons/header_icon_unknow.svg" alt="" loading="eager" width="16" height="16" class="l-header__social-icon">
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+        <main class="l-main">
+            <section id="home" class="p-section-hero">
+                <div class="l-wrapper">
+                    <div class="p-section-hero__content">
+                        <h1 class="p-section-hero__title">
+                            Hello, I’m a professional lawyer for almost <strong class="p-section-hero__title-bolder">13 years.</strong>
+                        </h1>
+                        <p class="p-section-hero__description">
+                            Phasellus malesuada nibh sit amet leo blandit finibus. Ut lorem neque, egestas vel nisi ut, pharetra venenatis enim.
+                        </p>
+                        <ul class="p-section-hero__list">
+                            <li class="p-section-hero__item">
+                                <a href="#" target="_blank" class="c-button c-button--primary p-section-hero__button">
+                                    <span class="p-section-hero__button-text">
+                                        Book Appointments
+                                    </span>
+                                </a>
+                            </li>
+                            <li class="p-section-hero__item">
+                                <a href="#" target="_blank" class="c-button c-button--primary p-section-hero__button">
+                                    <span class="p-section-hero__button-text">
+                                        Customer Feedback
+                                    </span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <figure class="p-section-hero__photo">
+                        <img src="./asset/images/hero_image.svg" alt="Winston Potter" loading="eager" height="470" width="470" class="p-section-hero__image">
+                    </figure>
+                </div>
+            </section>
+            <div class="p-section-social">
+                <div class="l-wrapper">
+                    <p class="p-section-social__title">
+                        I helped 
+                        <strong class="p-section-social__title-blue">
+                            280+ peoples
+                        </strong>
+                         to win their fair and they are happy 
+                        <span class="p-section-social__title-dot">.</span> 
+                    </p>
+                    <ul class="p-section-social__list">
+                        <li class="p-section-social__item">
+                            <a href="https://www.amazon.com/" target="_blank" rel="noopener" class="p-section-social__link">
+                                <img src="./asset/icons/social_icon_01.svg" alt="Amazon" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                                <img src="./asset/icons/social_icon_01_hover.svg" alt="Amazon" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                            </a>
+                        </li>
+                        <li class="p-section-social__item">
+                            <a href="https://dribbble.com/" target="_blank" rel="noopener" class="p-section-social__link">
+                                <img src="./asset/icons/social_icon_02.svg" alt="dribbble" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                                <img src="./asset/icons/social_icon_02_hover.svg" alt="dribbble" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                            </a>
+                        </li>
+                        <li class="p-section-social__item">
+                            <a href="https://www.google.gg/index.html" target="_blank" rel="noopener" class="p-section-social__link">
+                                <img src="./asset/icons/social_icon_03.svg" alt="google" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                                <img src="./asset/icons/social_icon_03_hover.svg" alt="google" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                            </a>
+                        </li>
+                        <li class="p-section-social__item">
+                            <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="p-section-social__link">
+                                <img src="./asset/icons/social_icon_04.svg" alt="Linked in" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                                <img src="./asset/icons/social_icon_04_hover.svg" alt="Linked in" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                            </a>
+                        </li>
+                        <li class="p-section-social__item">
+                            <a href="https://medium.com/" target="_blank" rel="noopener" class="p-section-social__link">
+                                <img src="./asset/icons/social_icon_05.svg" alt="Medium" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                                <img src="./asset/icons/social_icon_05_hover.svg" alt="Medium" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                            </a>
+                        </li>
+                        <li class="p-section-social__item">
+                            <a href="https://www.microsoft.com" target="_blank" rel="noopener" class="p-section-social__link">
+                                <img src="./asset/icons/social_icon_06.svg" alt="Microsoft" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                                <img src="./asset/icons/social_icon_06_hover.svg" alt="Microsoft" loading="lazy" width="170" height="56" class="p-section-social__icon">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <section id="experiences" class="p-section-experiences">
+                <div class="l-wrapper">
+                    <h2 class="c-heading c-heading--primary p-section-experiences__title">
+                        My Experiences
+                    </h2>
+                    <p class="c-text--description c-text--align-center p-section-experiences__description">
+                        Sed ac posuere neque, scelerisque porta nulla. Aliquam erat volutpat, Nulla in mi malesuada.
+                    </p>
+                    <div class="p-section-experiences__wrapper">
+                        <div class="p-section-experiences__photo">
+                            <img src="./asset/images/experiences_image.svg" alt="My Experiences" loading="lazy" width="500" height="500" class="p-section-experiences__image">
+                            <img src="./asset/icons/experiences_icon.svg" loading="lazy" width="24" height="24" alt="" class="u-trans p-section-experiences__icon">
+                        </div>
+                        <dl class="p-section-experiences__list">
+                            <div class="p-section-experiences__list-wrapper">
+                                <dt class="p-section-experiences__list-term">
+                                    <p class="p-section-experiences__list-subtitle">
+                                        Supreme & High Court
+                                    </p>
+                                    <time datetime="2016-01" class="p-section-experiences__list-time">Jan, 2016</time>
+                                    <span class="p-section-experiences__list-text">to</span>
+                                    <time datetime="2021-01" class="p-section-experiences__list-time">Jan, 2021</time>
+                                </dt>
+                                <dd class="p-section-experiences__list-description">
+                                    <h3 class="c-heading c-heading--tertiary p-section-experiences__list-description-subtitle">
+                                        Head Laywer of Google and Apple
+                                    </h3>
+                                    <p class="c-text--description p-section-experiences__list-content">
+                                        Duis magna risus, convallis vel purus eu, sollicitudin volutpat velit. Duis fringilla nibh urna, quis rutrum nisl hendrerit quis. 
+                                    </p>
+                                </dd>
+                            </div>
+                            <div class="p-section-experiences__list-wrapper">
+                                <dt class="p-section-experiences__list-term">
+                                    <p class="p-section-experiences__list-subtitle">
+                                        High Court
+                                    </p>
+                                    <time datetime="2016-01" class="p-section-experiences__list-time">Jan, 2016</time>
+                                    <span class="p-section-experiences__list-text">to</span>
+                                    <time datetime="2021-01" class="p-section-experiences__list-time">Jan, 2021</time>
+                                </dt>
+                                <dd class="p-section-experiences__list-description">
+                                    <h3 class="c-heading c-heading--tertiary p-section-experiences__list-description-subtitle">
+                                        Criminal Defense Lawyer
+                                    </h3>
+                                    <p class="c-text--description c-text--em3 p-section-experiences__list-content">
+                                        Duis magna risus, convallis vel purus eu, sollicitudin volutpat velit. Duis fringilla nibh urna, quis rutrum nisl hendrerit quis. 
+                                    </p>
+                                </dd>
+                            </div>
+                            <div class="p-section-experiences__list-wrapper">
+                                <dt class="p-section-experiences__list-term">
+                                    <p class="p-section-experiences__list-subtitle">
+                                        District Court
+                                    </p>
+                                    <time datetime="2016-01" class="p-section-experiences__list-time">Jan, 2016</time>
+                                    <span class="p-section-experiences__list-text">to</span>
+                                    <time datetime="2021-01" class="p-section-experiences__list-time">Jan, 2021</time>
+                                </dt>
+                                <dd class="p-section-experiences__list-description">
+                                    <h3 class="c-heading c-heading--tertiary p-section-experiences__list-description-subtitle">
+                                        Divorce Lawyer
+                                    </h3>
+                                    <p class="c-text--description c-text--em3 p-section-experiences__list-content">
+                                       Vestibulum placerat at ligula id sollicitudin. Aenean vitae erat nec enim congue pretium. 
+                                    </p>
+                                </dd>
+                            </div>
+                        </dl>
+                    </div>
+                </div>
+            </section>
+            <div class="p-fact">
+                <div class="l-wrapper">
+                    <ul class="p-fact__list">
+                        <li class="p-fact__item">
+                            <div class="p-fact__item-box">
+                                <img src="./asset/icons/fact_icon_01.svg" alt="" loading="lazy" width="40" height="40" class="p-fact__item-icon">
+                            </div>
+                            <div class="p-fact__item-content">
+                                <p class="p-fact__item-content-top">
+                                    13+
+                                </p>
+                                <p class="p-fact__item-content-bottom">
+                                    Years of experience
+                                </p>
+                            </div>
+                        </li>
+                        <li class="p-fact__item">
+                            <div class="p-fact__item-box">
+                                <img src="./asset/icons/fact_icon_02.svg" alt="" loading="lazy" width="40" height="40" class="p-fact__item-icon">
+                            </div>
+                            <div class="p-fact__item-content">
+                                <p class="p-fact__item-content-top">
+                                    98.5%
+                                </p>
+                                <p class="p-fact__item-content-bottom">
+                                    Client Satisfaction
+                                </p>
+                            </div>
+                        </li>
+                        <li class="p-fact__item">
+                            <div class="p-fact__item-box">
+                                <img src="./asset/icons/fact_icon_03.svg" alt="" loading="lazy" width="40" height="40" class="p-fact__item-icon">
+                            </div>
+                            <div class="p-fact__item-content">
+                                <p class="p-fact__item-content-top">
+                                    279+
+                                </p>
+                                <p class="p-fact__item-content-bottom">
+                                    Happy Clients
+                                </p>
+                            </div>
+                        </li>
+                        <li class="p-fact__item">
+                            <div class="p-fact__item-box">
+                                <img src="./asset/icons/fact_icon_04.svg" alt="" loading="lazy" width="40" height="40" class="p-fact__item-icon">
+                            </div>
+                            <div class="p-fact__item-content">
+                                <p class="p-fact__item-content-top">
+                                    47+
+                                </p>
+                                <p class="p-fact__item-content-bottom">
+                                    awards
+                                </p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <section id="about" class="p-section-about">
+                <div class="l-wrapper">
+                    <div class="p-section-about__content">
+                        <h2 class="c-heading c-heading--primary p-section-about__title">
+                            I'm Winston Potter with a highly dedicated & hard working personality.
+                        </h2>
+                        <p class="c-text--description p-section-about__description">
+                            Pellentesque vitae nisi eget nisi dapibus accumsan. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Fusce sit amet leo sem. Sed ac posuere neque, scelerisque porta nulla. Aliquam erat volutpat.
+                        </p>
+                        <a href="#" target="_blank" rel="noopener" class="c-button c-button--primary p-section-about__button">
+                            <span class="p-section-about__button-text">
+                                Download Resume
+                            </span>
+                        </a>
+                    </div>
+                    <figure class="p-section-about__photo">
+                        <img src="./asset/images/about_image.svg" alt="Winston Potter" loading="lazy" height="500" width="570" class="p-section-about__image">
+                    </figure>   
+                </div>
+            </section>
+            <section id="education" class="p-section-education">
+                <div class="l-wrapper">
+                    <h2 class="c-heading c-heading--primary p-section-education__title">
+                        My Education & Awards
+                    </h2>
+                    <p class="c-text--description c-text--align-center p-section-education__description">
+                        Sed ac posuere neque, scelerisque porta nulla. Aliquam erat volutpat. Nulla in mi malesuada, luctus nibh quis, rutrum arcu.
+                    </p>
+                    <div class="p-section-education__content">
+                        <ul class="p-section-education__process">
+                            <li class="p-section-education__process-item">
+                                <figure class="p-section-education__process-photo">
+                                    <img src="./asset/images/edu_img_01.svg" alt="Bachelor of Laws (LLB)" loading="lazy" width="112" height="112" class="p-section-education__process-image">
+                                </figure>
+                                <div class="p-section-education__process-content">
+                                    <time datetime="2016" class="p-section-education__process-time">2016</time>
+                                    <span class="p-section-education__process-text">to</span>
+                                    <time datetime="2021" class="p-section-education__process-time">2021</time>
+                                    <span class="p-section-education__process-text p-section-education__process-text-dot">University of Oxford</span>
+                                    <h3 class="c-heading c-heading--secondary p-section-education__process-subtitle">
+                                        Bachelor of Laws (LLB)
+                                    </h3>
+                                    <p class="c-text--description p-section-education__process-description">
+                                        Mauris efficitur, felis eu commodo vehicula, arcu nunc vehicula nulla, at commodo tortor ligula id sapien.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="p-section-education__process-item">
+                                <figure class="p-section-education__process-photo">
+                                    <img src="./asset/images/edu_img_02.svg" alt="Bachelor of Science and Engineering" loading="lazy" width="112" height="112" class="p-section-education__process-image">
+                                </figure>
+                                <div class="p-section-education__process-content">
+                                    <time datetime="2012" class="p-section-education__process-time">2012</time>
+                                    <span class="p-section-education__process-text">to</span>
+                                    <time datetime="2016" class="p-section-education__process-time">2016</time>
+                                    <span class="p-section-education__process-text p-section-education__process-text-dot">University of Cambridge</span>
+                                    <h3 class="c-heading c-heading--secondary p-section-education__process-subtitle">
+                                        Bachelor of Science and Engineering
+                                    </h3>
+                                    <p class="c-text--description p-section-education__process-description">
+                                        Donec ut ex eu libero euismod dapibus id quis ipsum. Phasellus non feugiat turpis, non gravida. 
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="p-section-education__process-item">
+                                <figure class="p-section-education__process-photo">
+                                    <img src="./asset/images/edu_img_03.svg" alt="Bachelor of Communication" loading="lazy" width="112" height="112" class="p-section-education__process-image">
+                                </figure>
+                                <div class="p-section-education__process-content">
+                                    <time datetime="2010" class="p-section-education__process-time">2010</time>
+                                    <span class="p-section-education__process-text">to</span>
+                                    <time datetime="2016" class="p-section-education__process-time">2016</time>
+                                    <span class="p-section-education__process-text p-section-education__process-text-dot">University of Cambridge</span>
+                                    <h3 class="c-heading c-heading--secondary p-section-education__process-subtitle">
+                                        Bachelor of Communication
+                                    </h3>
+                                    <p class="c-text--description p-section-education__process-description">
+                                        Donec ut ex eu libero euismod dapibus id quis ipsum. Phasellus non feugiat turpis, non gravida. 
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                        <ul class="p-section-education__award">
+                            <li class="p-section-education__award-item">
+                                <figure class="p-section-education__award-photo">
+                                    <img src="./asset/images/edu_img_04.svg" alt="Best Laywer of the Month" loading="lazy" width="144" height="144" class="p-section-education__award-image">
+                                </figure>
+                                <div class="p-section-education__award-content">
+                                    <time datetime="2019-12-07" class="p-section-education__award-time">Dec 7, 2019</time>
+                                    <span class="p-section-education__award-text">Awwwards</span>
+                                    <h3 class="c-heading c-heading--secondary p-section-education__award-subtitle">Best Laywer of the Month.</h3>
+                                    <p class="c-text--description p-section-education__award-description">
+                                        Nulla et volutpat est, ac mattis urna. Mauris rhoncus massa et gravida tristique. Praesent iaculis pulvinar convallis.
+                                    </p>
+                                </div>
+                            </li>
+                            <li class="p-section-education__award-item">
+                                <figure class="p-section-education__award-photo">
+                                    <img src="./asset/images/edu_img_05.svg" alt="Top 40 Young Lawyers Awards." loading="lazy" width="144" height="144" class="p-section-education__award-image">
+                                </figure>
+                                <div class="p-section-education__award-content">
+                                    <time datetime="2019-12-07" class="p-section-education__award-time">Dec 7, 2019</time>
+                                    <span class="p-section-education__award-text">Awwwards</span>
+                                    <h3 class="c-heading c-heading--secondary p-section-education__award-subtitle">Top 40 Young Lawyers Awards.</h3>
+                                    <p class="c-text--description p-section-education__award-description">
+                                        Duis magna risus, convallis vel purus eu, sollicitudin volutpat velit. Duis fringilla nibh urna, quis rutrum nisl hendrerit quis.                                    
+                                    </p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div> 
+                </div>
+            </section>
+            <section id="testimonial" class="p-section-feedback">
+                <div class="l-wrapper">
+                    <h2 class="c-heading c-heading--primary p-section-feedback__title">
+                        My clients feedback
+                    </h2>
+                    <p class="c-text--description c-text--align-center p-section-feedback__description">
+                        Sed ac posuere neque, scelerisque porta nulla. Aliquam erat volutpat. Nulla in mi malesuada, luctus nibh quis, rutrum arcu.
+                    </p>
+                    <div class="p-section-feedback__icon">
+                        <img src="./asset/icons/feedback_icon_quote.svg" alt="" loading="lazy" width="40" height="40" class="p-section-feedback__quote">
+                    </div>
+                    <div class="p-section-feedback__testimonial">
+                        <div class="u-trans p-section-feedback__testimonial-icon">
+                            <img src="./asset/icons/feedback_icon_left.svg" alt="" loading="lazy" width="24" height="24" class="p-section-feedback__testimonial-image">
+                        </div>
+                        <p class="p-section-feedback__testimonial-top">
+                            “Duis tempor ultrices elit sollicitudin aliquet. Nulla facilisi. Donec sit amet nunc eros. Etiam et nisi in diam ultrices luctus in a dui. Mauris in sem aliquet ligula convallis vestibulum. Etiam non erat aliquam, lacinia nis.”
+                        </p>
+                        <div class="u-trans p-section-feedback__testimonial-icon">
+                            <img src="./asset/icons/feedback_icon_right.svg" alt="" loading="lazy" width="24" height="24" class="p-section-feedback__testimonial-image">
+                        </div>
+                    </div>
+                     <p class="p-section-feedback__testimonial-author">
+                        Cameron Williamson
+                    </p>
+                    <span class="p-section-feedback__testimonial-role">
+                        Ceo &amp; Founder of Google
+                    </span>
+                </div>
+            </section>
+            <section id="article" class="p-section-news">
+                <div class="l-wrapper">
+                    <h2 class="p-section-news__title">
+                        Blog & News
+                    </h2>
+                    <ul class="p-section-news__card">
+                        <li class="p-section-news__item">
+                            <figure class="p-section-news__photo">
+                                <img src="./asset/images/news_img_01.svg" alt="Duis magna risus, convallis vel purus eu, sollicitudin volutpat velit." loading="lazy" width="370" height="264" class="p-section-news__image">
+                            </figure>
+                            <span class="p-section-news__fun-fact">
+                                <time datetime="2020-10-22" class="p-section-new__time">22 Oct, 2020</time>
+                                &nbsp;/&nbsp; 246 Comments
+                            </span>
+                            <h3 class="p-section-news__subtitle">
+                                Duis magna risus, convallis vel purus eu, sollicitudin volutpat velit.
+                            </h3>
+                            <p class="c-text--description p-section-news__description">
+                                Maecenas blandit auctor tempor. Class aptent taciti sociosqu ad litora torquent per conubia nostra.
+                            </p>
+                            <a href="#" class="u-trans p-section-news__button">
+                                <span class="p-section-news__button-text">
+                                    Read more
+                                </span>
+                            </a>
+                        </li>
+                        <li class="p-section-news__item">
+                            <figure class="p-section-news__photo">
+                                <img src="./asset/images/news_img_02.svg" alt="Donec ut ex eu libero euismod dapibus id quis ipsum. " loading="lazy" width="370" height="264" class="p-section-news__image">
+                            </figure>
+                            <span class="p-section-news__fun-fact">
+                                <time datetime="2020-09-08" class="p-section-new__time">8 Sep, 2020</time>
+                                &nbsp;/&nbsp; 246 Comments
+                            </span>
+                            <h3 class="p-section-news__subtitle">
+                                Donec ut ex eu libero euismod dapibus id quis ipsum. 
+                            </h3>
+                            <p class="c-text--description p-section-news__description">
+                                Phasellus non feugiat turpis, non gravida lorem. Nulla fermentum odio in dolor dapibus, ac eleifend lectus ullamcorper. 
+                            </p>
+                            <a href="#" class="u-trans p-section-news__button">
+                                <span class="p-section-news__button-text">
+                                    Read more
+                                </span>
+                            </a>
+                        </li>
+                        <li class="p-section-news__item">
+                            <figure class="p-section-news__photo">
+                                <img src="./asset/images/news_img_03.svg" alt="Maecenas congue cursus metus eget bibendum phasellus dign." loading="lazy" width="370" height="264" class="p-section-news__image">
+                            </figure>
+                            <span class="p-section-news__fun-fact">
+                                <time datetime="2020-05-24" class="p-section-new__time">24 May, 2020</time>
+                                &nbsp;/&nbsp; 246 Comments
+                            </span>
+                            <h3 class="p-section-news__subtitle">
+                                Maecenas congue cursus metus eget bibendum phasellus dign.
+                            </h3>
+                            <p class="c-text--description p-section-news__description">
+                                Praesent semper enim at lacus sagittis, non semper eros ullamcorper. Duis id elemtum nisl, eu tincidunt nisl.
+                            </p>
+                            <a href="#" class="u-trans p-section-news__button">
+                                <span class="p-section-news__button-text">
+                                    Read more
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+            <section id="contact" class="p-section-contact">
+                <div class="l-wrapper">
+                    <div class="p-section-contact__information">
+                        <h2 class="c-heading c-heading--primary p-section-contact__title">Are you facing any problem, Book an appointment!</h2>
+                        <p class="p-section-contact__description">
+                            Aliquam neque diam, tincidunt a lacinia quis, imperdiet quis quam. Phasellus id libero purus. Fusce vestibulum luctus ve.
+                        </p>
+                        <ul class="p-section-contact__list">
+                            <li class="p-section-contact__item">
+                                <a href="mailto:kevin.gilbert.com" target="_blank" rel="noopener" class="u-trans p-section-contact__link">
+                                    <div class="p-section-contact__icon">
+                                        <img src="./asset/icons/mail_icon.svg" alt="" loading="lazy" width="36" height="36" class="p-section-contact__image">
+                                    </div>
+                                    <div class="p-section-contact__content">
+                                        <p class="p-section-contact__information-top">
+                                            Chat with me
+                                        </p>
+                                        <p class="p-section-contact__information-bottom">
+                                            kevin.gilbert.com
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                            <li class="p-section-contact__item">
+                                <a href="tel:+12025550190" target="_blank" rel="noopener" class="u-trans p-section-contact__link">
+                                    <div class="p-section-contact__icon">
+                                        <img src="./asset/icons/phone_icon.svg" alt="" loading="lazy" width="36" height="36" class="p-section-contact__image">
+                                    </div>
+                                    <div class="p-section-contact__content">
+                                        <p class="p-section-contact__information-top">
+                                            Call Me
+                                        </p>
+                                        <p class="p-section-contact__information-bottom">
+                                            +1 202 555 0190
+                                        </p>
+                                    </div>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="p-section-contact__book">
+                        <h3 class="p-section-contact__book-title">
+                           Book Appointment With Me. 
+                        </h3>
+                        <p class="c-text--description p-section-contact__book-description">
+                            Do you fancy saying hi to me or do you want to get started with your project and you need my help? Feel free to contact me. I will reply within 48 hours.
+                        </p>
+                        <form class="p-section-contact__book-form">
+                            <div class="p-section-contact__book-wrapper">
+                                <input name="name" type="text" placeholder="Full Name" class="p-section-contact__name">
+                                <input name="email" type="email" placeholder="Email Address" class="p-section-contact__email">
+                            </div>
+                            <input type="text" name="subject" placeholder="Subject" class="p-section-contact__subject">
+                            <div class="p-section-contact__book-wrapper">
+                                <input name="date" type="date" class="p-section-contact__date">
+                                <select name="time" class="p-section-contact__time">
+                                    <option value="" disabled selected hidden>Time</option>
+                                </select>
+                            </div>
+                            <input name="message" type="text" placeholder="Message" class="p-section-contact__message">
+                            <button class="c-button c-button--primary p-section-contact__submit" type="submit">
+                                <span class="p-section-contact__button-text">
+                                    Book appointment
+                                </span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="l-footer">
+            <div class="l-wrapper">
+                <div class="l-footer__inner">
+                    <a href="#" class="u-trans l-footer__logo">
+                        <img src="./asset/icons/footer_logo.svg" alt="WINSTON POTTER" loading="lazy" width="228" height="56" class="l-footer__logo-image">
+                    </a>
+                    <nav class="l-footer__nav">
+                        <ul class="l-footer__menu">
+                            <li class="l-footer__item">
+                                <a href="#home" class="l-footer__link">Home</a>
+                            </li>
+                            <li class="l-footer__item">
+                                <a href="#about" class="l-footer__link">About</a>
+                            </li>
+                            <li class="l-footer__item">
+                                <a href="#services" class="l-footer__link">Services</a>
+                            </li>
+                            <li class="l-footer__item">
+                                <a href="#article" class="l-footer__link">Article</a>
+                            </li>
+                            <li class="l-footer__item">
+                                <a href="#projects" class="l-footer__link">Projects</a>
+                            </li>
+                            <li class="l-footer__item">
+                                <a href="#contact" class="l-footer__link">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                    <ul class="l-footer__social-list">
+                        <li class="l-footer__social-item">
+                            <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="u-trans l-footer__social-link">
+                                <img src="./asset/icons/footer_icon_fb.svg" alt="facebook" loading="eager" width="16" height="16" class="l-footer__social-icon">
+                            </a>
+                        </li>
+                        <li class="l-footer__social-item">
+                            <a href="https://x.com/" target="_blank" rel="noopener" class="u-trans l-footer__social-link">
+                                <img src="./asset/icons/footer_icon_twitter.svg" alt="Twitter" loading="eager" width="16" height="16" class="l-footer__social-icon">
+                            </a>
+                        </li>
+                        <li class="l-footer__social-item">
+                            <a href="https://www.linkedin.com/login/" target="_blank" rel="noopener" class="u-trans l-footer__social-link">
+                                <img src="./asset/icons/footer_icon_linkedin.svg" alt="Linked in" loading="eager" width="16" height="16" class="l-footer__social-icon">
+                            </a>
+                        </li>
+                        <li class="l-footer__social-item">
+                            <a href="#" target="_blank" rel="noopener" class="u-trans l-footer__social-link">
+                                <img src="./asset/icons/footer_icon_unknow.svg" alt="" loading="eager" width="16" height="16" class="l-footer__social-icon">
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <small class="l-footer__copy-right">
+                    &copy; 2022 Winston Potter
+                </small>
+            </div>
+            <div class="u-trans l-footer__mode">
+                <img src="./asset/icons/mode_icon.svg" alt="" loading="eager" width="24" height="24" class="l-footer__icon">
+            </div>
+        </footer>
+    </div>
+    
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+
+<script>
+var app = app || {};
+
+app.init = function () {
+    app.navigationBlock();
+};
+
+var offsetY = window.pageYOffset;
+
+app.closeMenuBlock = function () {
+    $('body').css({
+        position: 'static',
+        top: 'auto',
+        minWidth: '0'
+    });
+
+    $(window).scrollTop(offsetY);
+};
+
+app.navigationBlock = function () {
+    var navigationBlock = $('.l-header__nav');
+
+    $('.js-button-hamburger').click(function () {
+        $(this).toggleClass('is-active');
+
+        if ($(this).hasClass('is-active')) {
+            offsetY = window.pageYOffset;
+
+            $('body').css({
+                position: 'fixed',
+                top: -offsetY + 'px',
+                width: '100%'
+            });
+
+            navigationBlock.stop().fadeIn(300);
+        } else {
+            app.closeMenuBlock();
+            navigationBlock.stop().fadeOut(300);
+        }
+
+        return false;
+    });
+
+    $('.l-header__menu-link').click(function () {
+        if ($('.js-button-hamburger').is(':visible')) {
+            $('.js-button-hamburger').removeClass('is-active');
+            app.closeMenuBlock();
+            navigationBlock.stop().fadeOut(300);
+        }
+    });
+};
+
+$(function () {
+    app.init();
+});
+</script>
+</body>
+</html>

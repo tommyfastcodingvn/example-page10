@@ -1,0 +1,262 @@
+@media (max-width: 1024px)
+{
+    .l-header__hamburger {
+        display: block;
+        position: absolute;
+        right: 16px;
+        top: 32.5px;
+        z-index: 100000; 
+    }
+    
+    .l-header__hamburger.is-active .l-header__hamburger-line { background-color: #fff; }
+    .l-header__hamburger.is-active .l-header__hamburger-line:nth-child(1) { transform: translateY(8px) rotate(-45deg); }
+    .l-header__hamburger.is-active .l-header__hamburger-line:nth-child(2) { opacity: 0; }
+    .l-header__hamburger.is-active .l-header__hamburger-line:nth-child(3) { transform: translateY(-8px) rotate(45deg); }
+
+    .l-header__nav {
+        position: fixed;
+        inset: 0;
+        background: #132238; 
+        display: none;
+        z-index: 99999;
+        padding-top: 100px;
+        overflow-y: auto;
+        width: 100%;
+    }
+
+    .l-header__menu {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .l-header__menu-link {
+        color: #ffffff;
+        font-size: 18px;
+        padding: 10px 0;
+    }
+    .l-header__social-list{
+        justify-content: space-around;
+        width: 70%;
+        margin: 32px auto 0 auto;
+    }
+    .l-header__common{
+        padding: 24px 0;
+    }
+    .p-section-hero,.p-section-social,.p-fact,.p-section-about,
+    .p-section-education,.p-section-feedback,.p-section-news,
+    .p-section-contact{
+        padding: 64px 0;
+    }
+    .p-section-hero{
+        text-align: center;
+    }
+    .p-section-hero__list{
+        justify-content: center;
+        max-width: 100%;
+    }
+    .p-section-hero__image{
+        margin: 0 auto;
+    }
+    .p-section-social__title{
+        max-width: 100%;
+    }
+    .p-section-social__list{
+        justify-self: center;
+        grid-template-columns: repeat(3, minmax(100px, 170px));
+    }
+    .p-section-experiences{
+        padding-bottom: 64px;
+    }
+    .p-fact__list{
+        grid-template-columns: repeat(2, minmax(100px, 1fr));
+        gap: 24px;
+    }
+    .p-fact__item{
+        margin-left: 64px;
+    }
+    .p-section-about__content{
+        min-width: 300px;
+    }
+    .p-section-about__title{
+        margin-bottom: 16px;
+    }
+    .l-footer__inner{
+        flex-direction: column;
+        justify-content: center;
+    }
+    .l-footer__logo-image{
+        margin: 0 auto;
+    }
+    .l-footer__menu,.l-footer__social-list{
+        justify-content: center;
+        gap: 24px;
+        padding: 0;
+    }
+    .l-footer__copy-right{
+        margin-top: 16px;
+    }
+    .l-footer__menu{
+        margin-left: 0;
+    }
+    .l-footer__mode{
+        bottom: 60px;
+        right: 30px;
+    }
+}
+@media (max-width: 768px){
+    .l-wrapper{
+        width: min(1170px, 100% - 32px);
+    }
+    .l-header__common{
+        padding: 16px 0;
+    }
+    .p-section-hero{
+        padding: 32px 0px;
+    }
+    .p-section-hero .l-wrapper{
+        flex-direction: column;
+    }
+    .p-section-hero__item{
+        flex: 1;
+    }
+    .p-section-hero__button{
+        margin: 0 auto;
+        width: 100%;
+        max-width: 400px;
+        min-width: 300px;
+    }
+    .p-section-hero__photo{
+        min-width: 300px;
+    }
+    .p-section-social,.p-fact,.p-section-about,.p-section-education,
+    .p-section-feedback,.p-section-news,.p-section-contact{
+        padding: 32px 0;
+    }
+    .p-section-social__list{
+        justify-self: center;
+        gap: 16px;
+        grid-template-columns: repeat(3, minmax(100px, 170px));
+    }
+    .p-section-experiences{
+        padding-bottom: 32px;
+    }
+    .p-section-experiences__title{
+        margin-bottom: 12px;
+    }
+    .p-section-experiences__description{
+        margin-bottom: 24px;
+    }
+    .p-section-experiences__photo{
+        min-width:320px;
+    }
+    .p-section-experiences__icon{
+        padding: 12px;
+        width: 36px;
+        height: 36px;
+    }
+    .p-fact__list{
+        gap: 16px;
+    }
+    .p-fact__item{
+        margin-left: 0px;
+        gap: 12px;
+    }
+    .p-fact__item-box{
+        min-width: 40px;
+    }
+    .p-section-about .l-wrapper{
+        flex-direction: column;
+        text-align: center;
+    }
+    .p-section-about__title{
+        text-align: center;
+    }
+    .p-section-about__button{
+        margin: 0 auto;
+        width: 100%;
+        max-width: 400px;
+        min-width: 300px;
+    }
+    .p-section-education__title{
+        margin-bottom: 16px;
+    }
+    .p-section-education__description{
+        margin-bottom: 32px;
+    }
+    .p-section-education__process{
+        min-width: 300px;
+    }
+    .p-section-education__award{
+        min-width: 300px;
+    }
+    .p-section-education__award-item{
+        padding: 16px;
+    }
+    .p-section-education__award-photo{
+        max-width: 144px;
+        max-height: 144px;
+    }
+    .p-section-feedback__icon{
+        width: 24px;
+    }
+    .p-section-feedback__testimonial{
+        gap: 12px;
+    }
+    .p-section-feedback__description{
+        margin-bottom: 24px;
+    }
+    .p-section-feedback__testimonial-icon{
+        padding: 8px;
+        min-width: 32px;
+    }
+    .p-section-feedback__testimonial-image{
+        width: 16px;
+        height: 16px;
+    }
+    .p-section-news__card{
+        grid-template-columns: repeat(1, minmax(300px,450px));
+        justify-self: center;
+        gap: 16px;
+    }
+    .p-section-contact .l-wrapper{
+        flex-direction: column;
+    }
+    .p-section-contact__information{
+        min-width: 200px;
+    }
+    .p-section-contact__description{
+        text-align: center;
+    }
+    .p-section-contact__item{
+        padding: 16px;
+    }
+    .p-section-contact__book{
+        min-width: 300px;
+    }
+    .p-section-contact__book-wrapper{
+        display: block;
+    }
+    .p-section-contact__submit{
+        margin: 0 auto;
+        width: 100%;
+        max-width: 400px;
+        min-width: 300px;
+    }
+    .p-section-contact__button-text{
+        justify-content: center;
+    }
+    .l-footer__menu{
+        display: grid;
+        justify-self: center;
+        gap: 32px;
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .l-footer{
+        padding: 32px 0 16px 0;
+    }
+    .l-footer__mode{
+        bottom: 30px;
+        right: 30px;
+        padding: 8px;
+    }
+}
